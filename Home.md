@@ -1,4 +1,4 @@
-![Quorum 128 with FDD](img/Quorum-128-with-FDD.jpg_600px.jpg)
+![Quorum 128 with FDD](img/Quorum-128-with-FDD_600px.jpg)
 
 Руководство по программированию в системе CP/M-80, распространявшееся на дискетах к компьютеру "Кворум".
 
